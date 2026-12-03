@@ -11,7 +11,6 @@ Web3 & DeFi builder focused on **Solana tooling**, **EVM / DEX interfaces**, **r
 | [**tailscope-solana**](https://github.com/GPOLNFT/tailscope-solana) | TypeScript · Next.js · Solana | Solana LP backtester, execution auditor, RWA risk terminal, and multi-RPC Actions ([Live](https://tailscope-solana.vercel.app)) |
 | [**ammora-exchange**](https://github.com/GPOLNFT/ammora-exchange) | JavaScript · HTML/CSS · DeFi | AmmoraSwap decentralized exchange interface on GIWA Sepolia powered by Ammora Protocol SDK |
 | [**squeekchain-dashboard**](https://github.com/GPOLNFT/squeekchain-dashboard) | JavaScript · HTML/CSS | SqueekVision — real-time network monitoring dashboard for SqueekChain |
-| [**squeekpulse**](https://github.com/GPOLNFT/squeekpulse) | JavaScript · Canvas · Generative Art | SqueekPulse — generative visual experience driven by live SqueekChain activity |
 | [**standard-reserve-simulator**](https://github.com/GPOLNFT/standard-reserve-simulator) | JavaScript · HTML/CSS · DeFi | Interactive monetary policy simulator for autonomous on-chain central bank mechanics |
 
 ---
